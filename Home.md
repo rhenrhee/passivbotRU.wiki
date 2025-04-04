@@ -1,1 +1,1 @@
-Welcome to the passivbotRU wiki!
+Добро пожаловать в базу знаний passivbotRU!
